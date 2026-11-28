@@ -30,3 +30,7 @@
 - [生成失败时保留上一个可用版本](13-build-failure-isolation.md)
 
 - [液体压强相同，深度为什么可以不同](14-hydrostatic-depth-and-gauge-pressure.md)
+
+- [斜边上的高：从母子相似到两个有效位置](15-right-triangle-altitude.md)
+
+- [停留与返回怎样改变位置、路程和平均值](16-round-trip-position-distance.md)
