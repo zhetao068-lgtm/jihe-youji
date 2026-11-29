@@ -34,3 +34,7 @@
 - [斜边上的高：从母子相似到两个有效位置](15-right-triangle-altitude.md)
 
 - [停留与返回怎样改变位置、路程和平均值](16-round-trip-position-distance.md)
+
+- [密度测量中的差量：质量和体积要对应同一份物质](17-density-difference-readings.md)
+
+- [反射角从哪里量：法线、镜面与传播方向](18-reflection-normal-and-directions.md)
