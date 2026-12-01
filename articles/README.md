@@ -38,3 +38,7 @@
 - [密度测量中的差量：质量和体积要对应同一份物质](17-density-difference-readings.md)
 
 - [反射角从哪里量：法线、镜面与传播方向](18-reflection-normal-and-directions.md)
+
+- [圆与直线的位置：先找垂距，再比较半径](19-circle-line-distance.md)
+
+- [定周长矩形的面积：最大值、两个解与取值范围](20-fixed-perimeter-area.md)
