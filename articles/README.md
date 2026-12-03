@@ -42,3 +42,7 @@
 - [圆与直线的位置：先找垂距，再比较半径](19-circle-line-distance.md)
 
 - [定周长矩形的面积：最大值、两个解与取值范围](20-fixed-perimeter-area.md)
+
+- [将军饮马的最短点：反射、等号与取点范围](21-reflection-shortest-path.md)
+
+- [欧姆定律的图线：斜率、坐标轴与电压归属](22-ohm-current-voltage-slopes.md)
