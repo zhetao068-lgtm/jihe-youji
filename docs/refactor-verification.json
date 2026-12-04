@@ -1,0 +1,31 @@
+{
+  "artifactDownload": "https://github.com/zhetao068-lgtm/jihe-youji/releases/tag/v1.2.0",
+  "metrics": {
+    "schemaVersion": 1,
+    "version": "1.2.0",
+    "applicationSource": {
+      "beforeBytes": 376610,
+      "afterBytes": 187547,
+      "reductionPercent": 50.2,
+      "beforeFiles": 14,
+      "afterFiles": 7
+    },
+    "curriculumData": {
+      "format": "JSON data only; no executable functions",
+      "bytes": 314721,
+      "fullModels": 195,
+      "publicModels": 32
+    },
+    "countingNote": "应用程序与内容编译源码文件的 UTF-8 字节数；内嵌说明、参数、边界及答案改为独立 JSON 数据。第三方依赖、历史档案、测试工具与原生构建脚本不计入此项。独立数据文件未计入程序源码减量。",
+    "beforeAfterChecks": {
+      "matchingSvgAndReadoutStates": 1315,
+      "fullQuizzes": 195,
+      "previewQuizzes": 32,
+      "mobileTwoTouch": true,
+      "realLearningRecordsRead": false
+    }
+  },
+  "buildStatus": "verified",
+  "publicReleaseVerified": true,
+  "buildVersion": "1.2.0"
+}

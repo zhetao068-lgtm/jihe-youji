@@ -5,16 +5,16 @@
   "status": "local-build-verified",
   "editions": [
     {
-      "physics": 48,
       "math": 147,
       "edition": "full",
+      "physics": 48,
       "sliderAndScenarioChecks": 762,
       "models": 195
     },
     {
-      "physics": 10,
       "math": 22,
       "edition": "preview",
+      "physics": 10,
       "sliderAndScenarioChecks": 138,
       "models": 32
     }
@@ -28,10 +28,35 @@
     "privacy-scan",
     "defender-scan"
   ],
-  "releaseAssetsChanged": false,
+  "releaseAssetsChanged": true,
   "limitations": [
     "Android device compatibility has not been verified.",
     "Windows application has no commercial code signature."
   ],
-  "download": "https://github.com/zhetao068-lgtm/jihe-youji/releases/latest"
+  "download": "https://github.com/zhetao068-lgtm/jihe-youji/releases/tag/v1.2.0",
+  "refactor": {
+    "schemaVersion": 1,
+    "version": "1.2.0",
+    "applicationSource": {
+      "beforeBytes": 376610,
+      "afterBytes": 187547,
+      "reductionPercent": 50.2,
+      "beforeFiles": 14,
+      "afterFiles": 7
+    },
+    "curriculumData": {
+      "format": "JSON data only; no executable functions",
+      "bytes": 314721,
+      "fullModels": 195,
+      "publicModels": 32
+    },
+    "countingNote": "应用程序与内容编译源码文件的 UTF-8 字节数；内嵌说明、参数、边界及答案改为独立 JSON 数据。第三方依赖、历史档案、测试工具与原生构建脚本不计入此项。独立数据文件未计入程序源码减量。",
+    "beforeAfterChecks": {
+      "matchingSvgAndReadoutStates": 1315,
+      "fullQuizzes": 195,
+      "previewQuizzes": 32,
+      "mobileTwoTouch": true,
+      "realLearningRecordsRead": false
+    }
+  }
 }
