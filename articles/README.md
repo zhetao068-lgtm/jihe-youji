@@ -46,3 +46,7 @@
 - [将军饮马的最短点：反射、等号与取点范围](21-reflection-shortest-path.md)
 
 - [欧姆定律的图线：斜率、坐标轴与电压归属](22-ohm-current-voltage-slopes.md)
+
+- [目录搜索为何没有结果：科目范围与多个关键词](23-catalog-scope-and-search-terms.md)
+
+- [反比例函数的面积常量：固定 k 与改变 k](24-inverse-variation-area-and-parameter.md)
