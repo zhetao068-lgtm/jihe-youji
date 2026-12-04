@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "version": "1.1.0",
-  "verifiedAt": "2026-11-21T10:38:41.0383661+08:00",
+  "version": "1.2.0",
+  "verifiedAt": "2026-12-04T22:19:18.1326272+08:00",
   "status": "local-build-verified",
   "editions": [
     {
-      "edition": "full",
-      "math": 147,
-      "sliderAndScenarioChecks": 762,
       "physics": 48,
+      "math": 147,
+      "edition": "full",
+      "sliderAndScenarioChecks": 762,
       "models": 195
     },
     {
-      "edition": "preview",
-      "math": 22,
-      "sliderAndScenarioChecks": 138,
       "physics": 10,
+      "math": 22,
+      "edition": "preview",
+      "sliderAndScenarioChecks": 138,
       "models": 32
     }
   ],

@@ -15,6 +15,6 @@
 
 公开仓库同步说明和经过筛选的验证记录。源码、完整版内容、签名密钥、本机绝对路径与学习记录不进入此次同步。
 
-本次调整针对生成和文件保存流程，应用版本仍为 1.1.0。[构建验证记录](build-verification.json)记录本地构建结果；本次没有替换 GitHub Release 安装包。可下载版本与校验值见 [Releases](https://github.com/zhetao068-lgtm/jihe-youji/releases/latest)。
+本次调整针对生成和文件保存流程，应用版本仍为 1.2.0。[构建验证记录](build-verification.json)记录本地构建结果；本次没有替换 GitHub Release 安装包。可下载版本与校验值见 [Releases](https://github.com/zhetao068-lgtm/jihe-youji/releases/latest)。
 
 Android 已完成浏览器手机尺寸交互和 APK 签名、权限检查，真机兼容性待验证；Windows 程序尚无商业代码签名。
