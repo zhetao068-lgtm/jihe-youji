@@ -50,3 +50,7 @@
 - [目录搜索为何没有结果：科目范围与多个关键词](23-catalog-scope-and-search-terms.md)
 
 - [反比例函数的面积常量：固定 k 与改变 k](24-inverse-variation-area-and-parameter.md)
+
+- [相邻两角的平分线为何保持固定夹角](25-adjacent-angle-bisectors.md)
+
+- [把图形、控点和读数一起纳入回归验证](26-dynamic-model-regression.md)
