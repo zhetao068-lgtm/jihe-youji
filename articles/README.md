@@ -54,3 +54,7 @@
 - [相邻两角的平分线为何保持固定夹角](25-adjacent-angle-bisectors.md)
 
 - [把图形、控点和读数一起纳入回归验证](26-dynamic-model-regression.md)
+
+- [平行四边形推斜后，对角线还等长吗](27-parallelogram-diagonal-midpoints.md)
+
+- [小磁针在条形磁铁周围怎样改变方向](28-compass-direction-and-pole-reversal.md)
