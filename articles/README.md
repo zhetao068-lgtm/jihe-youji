@@ -58,3 +58,7 @@
 - [平行四边形推斜后，对角线还等长吗](27-parallelogram-diagonal-midpoints.md)
 
 - [小磁针在条形磁铁周围怎样改变方向](28-compass-direction-and-pole-reversal.md)
+
+- [相向与追及中，怎样找全相距 3 的时刻](29-relative-motion-equal-distances.md)
+
+- [Android 体验版更新前怎样核对版本、应用 ID 和签名](30-android-version-and-signing-continuity.md)
