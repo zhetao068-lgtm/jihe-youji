@@ -62,3 +62,7 @@
 - [相向与追及中，怎样找全相距 3 的时刻](29-relative-motion-equal-distances.md)
 
 - [Android 体验版更新前怎样核对版本、应用 ID 和签名](30-android-version-and-signing-continuity.md)
+
+- [相似三角形的边长减半，面积为什么变成四分之一](31-similar-triangle-area-ratio.md)
+
+- [调整目录顺序后，离线收藏怎样找回原模型](32-offline-favorites-after-reordering.md)
