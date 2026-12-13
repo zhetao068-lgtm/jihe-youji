@@ -66,3 +66,7 @@
 - [相似三角形的边长减半，面积为什么变成四分之一](31-similar-triangle-area-ratio.md)
 
 - [调整目录顺序后，离线收藏怎样找回原模型](32-offline-favorites-after-reordering.md)
+
+- [两边都相等，为什么还要核对夹角](33-sas-included-angle-and-third-side.md)
+
+- [动角播放怎样随经过的时间推进](34-playback-time-and-frame-gaps.md)
