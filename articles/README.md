@@ -70,3 +70,7 @@
 - [两边都相等，为什么还要核对夹角](33-sas-included-angle-and-third-side.md)
 
 - [动角播放怎样随经过的时间推进](34-playback-time-and-frame-gaps.md)
+
+- [垂足在底边延长线上，动点面积怎样算](35-common-height-on-an-extended-base.md)
+
+- [画布缩放后，拖动怎样定位同一个数学点](36-svg-pointer-coordinate-mapping.md)
