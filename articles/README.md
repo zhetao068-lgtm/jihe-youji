@@ -74,3 +74,7 @@
 - [垂足在底边延长线上，动点面积怎样算](35-common-height-on-an-extended-base.md)
 
 - [画布缩放后，拖动怎样定位同一个数学点](36-svg-pointer-coordinate-mapping.md)
+
+- [直线经过同一个点，斜率为什么还会变](37-same-point-different-line-slopes.md)
+
+- [斜率自测怎样读全角数字、负号和括号](38-quiz-input-minus-and-parentheses.md)
