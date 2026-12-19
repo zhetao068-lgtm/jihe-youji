@@ -78,3 +78,7 @@
 - [直线经过同一个点，斜率为什么还会变](37-same-point-different-line-slopes.md)
 
 - [斜率自测怎样读全角数字、负号和括号](38-quiz-input-minus-and-parentheses.md)
+
+- [为什么面积为零的时刻会是一整段](39-zero-area-before-the-turn.md)
+
+- [公开体验版的 32 项模型怎样逐条验收](40-preview-catalog-verification.md)
