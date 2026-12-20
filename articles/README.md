@@ -82,3 +82,7 @@
 - [为什么面积为零的时刻会是一整段](39-zero-area-before-the-turn.md)
 
 - [公开体验版的 32 项模型怎样逐条验收](40-preview-catalog-verification.md)
+
+- [两条直线都能转动，三类角怎样判定平行](41-parallel-lines-three-angle-tests.md)
+
+- [正方体展开图的三对相对面怎样找](42-cube-net-opposite-faces.md)
