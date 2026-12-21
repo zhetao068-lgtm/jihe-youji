@@ -86,3 +86,7 @@
 - [两条直线都能转动，三类角怎样判定平行](41-parallel-lines-three-angle-tests.md)
 
 - [正方体展开图的三对相对面怎样找](42-cube-net-opposite-faces.md)
+
+- [两个动点怎样保持最大面积](43-rectangle-peak-independent-positions.md)
+
+- [连续拖动两个点，离线练习会保存哪个位置](44-offline-position-save-window.md)
