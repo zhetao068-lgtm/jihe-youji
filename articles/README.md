@@ -90,3 +90,7 @@
 - [两个动点怎样保持最大面积](43-rectangle-peak-independent-positions.md)
 
 - [连续拖动两个点，离线练习会保存哪个位置](44-offline-position-save-window.md)
+
+- [物体和光屏固定，凸透镜何时能在两处成像](45-thin-lens-two-sharp-positions.md)
+
+- [Windows 和 Android 体验版怎样核对同一套课程](46-preview-payload-windows-android.md)
