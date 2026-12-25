@@ -94,3 +94,7 @@
 - [物体和光屏固定，凸透镜何时能在两处成像](45-thin-lens-two-sharp-positions.md)
 
 - [Windows 和 Android 体验版怎样核对同一套课程](46-preview-payload-windows-android.md)
+
+- [并联时干路都是 2 A，两只电阻可以怎样搭配](47-parallel-same-total-current.md)
+
+- [三道小问答对两道，练习何时进入「已通过自测」](48-quiz-pass-catalog-progress.md)
