@@ -98,3 +98,7 @@
 - [并联时干路都是 2 A，两只电阻可以怎样搭配](47-parallel-same-total-current.md)
 
 - [三道小问答对两道，练习何时进入「已通过自测」](48-quiz-pass-catalog-progress.md)
+
+- [手拉手转过 90°，两条线段什么时候相交](49-rotation-chords-intersection.md)
+
+- [手机目录按钮怎样判断一次轻触](50-catalog-touch-displacement.md)
